@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Window Scroll Example</title>
+  <style>
+    body {
+      height: 2000px; /* Making the page tall enough to scroll */
+      font-family: Arial, sans-serif;
+    }
+    #scrollMessage {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      font-size: 20px;
+      background-color: rgba(0, 0, 0, 0.5);
+      color: white;
+      padding: 10px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+<div id="scrollMessage">Scroll position: 0</div>
+
+<script>
+  // Select the element to display the scroll position
+  const scrollMessage = document.getElementById('scrollMessage');
+
+  // Add event listener for the 'scroll' event
+  window.addEventListener('scroll', function() {
+    // Get the current scroll position
+    const scrollPosition = window.scrollY || window.pageYOffset;
+
+    // Update the message with the current scroll position
+    scrollMessage.textContent = 'Scroll position: ' + scrollPosition;
+  });
+</script>
+
+</body>
+</html>

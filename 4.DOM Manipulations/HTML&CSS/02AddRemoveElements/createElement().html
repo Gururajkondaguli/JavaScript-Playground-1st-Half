@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Div Example</title>
+</head>
+<body>
+<h1>Click the Button to Create a New Div</h1>
+<button onclick="createNewDiv()">Create New Div</button>
+
+<script>
+  function createNewDiv() {
+    // Create a new div element
+    let newDiv = document.createElement("div");
+
+    // Add some content to the new div
+    newDiv.textContent = "This is a new div added to the page!";
+
+    // Add a class for styling (optional)
+    newDiv.style.backgroundColor = "lightblue";
+    newDiv.style.padding = "20px";
+    newDiv.style.marginTop = "10px";
+
+// Add animation and color change
+    newDiv.style.transition = "background-color 1s ease, transform 1s ease";  // Smooth transition
+    newDiv.addEventListener('mouseover', function() {
+      newDiv.style.backgroundColor = "lightcoral";  // Change color on hover
+      newDiv.style.transform = "scale(1.1)";  // Slightly increase size on hover
+    });
+
+    newDiv.addEventListener('mouseout', function() {
+      newDiv.style.backgroundColor = "lightblue";  // Revert to original color
+      newDiv.style.transform = "scale(1)";  // Revert size back to normal
+    });
+
+
+
+    // Append the new div to the body
+    document.body.appendChild(newDiv);
+  }
+</script>
+</body>
+</html>
+
+
+
+
+<!--Explanation:-->
+
+<!--We use document.createElement("div") to create a new <div> element.-->
+<!--  The newDiv.textContent adds text to the new <div>.-->
+<!--    We add some styles to the div using style to make it look nice.-->
+<!--    Finally, we use appendChild(newDiv) to add the new <div> to the body of the webpage when the button is clicked.-->
+<!--      -->
+<!-- -->

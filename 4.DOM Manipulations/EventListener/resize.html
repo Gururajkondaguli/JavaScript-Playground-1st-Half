@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Window Resize Example</title>
+  <style>
+    #resizeMessage {
+      font-size: 20px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+<h1>Resize the window to see the effect</h1>
+<p id="resizeMessage">Current window width: <span id="windowWidth">Loading...</span></p>
+
+<script>
+  // Select the element where the width will be displayed
+  const windowWidthElement = document.getElementById('windowWidth');
+
+  // Function to update the window width
+  function updateWindowWidth() {
+    const width = window.innerWidth;
+    windowWidthElement.textContent = width;
+  }
+
+  // Initial window width update
+  updateWindowWidth();
+
+  // Add event listener for the 'resize' event
+  window.addEventListener('resize', function() {
+    updateWindowWidth(); // Update the width whenever the window is resized
+  });
+</script>
+
+</body>
+</html>

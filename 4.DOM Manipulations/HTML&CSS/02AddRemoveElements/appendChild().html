@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Append Div Example</title>
+</head>
+<body>
+<h1>Click the Button to Append a New Div</h1>
+<button onclick="appendDiv()">Append New Div</button>
+
+<script>
+  function appendDiv() {
+    // Create a new div element
+    let newDiv = document.createElement("div");
+
+    // Add content to the new div
+    newDiv.textContent = "This is a dynamically added div!";
+
+    // Style the new div
+    newDiv.style.backgroundColor = "lightgreen";
+    newDiv.style.padding = "15px";
+    newDiv.style.marginTop = "10px";
+    newDiv.style.border = "2px solid #4CAF50";
+
+    // Append the new div to the body of the document
+    document.body.appendChild(newDiv);
+  }
+</script>
+</body>
+</html>
+
+
+
+
+
+
+<!--Explanation:-->
+
+<!--The button triggers the appendDiv() function when clicked.-->
+<!--Inside the function, we create a new <div> element with document.createElement("div").-->
+<!--  We add text to the div with newDiv.textContent.-->
+<!--  The div is styled using the style property to change the background color, padding, and border.-->
+<!--  Finally, document.body.appendChild(newDiv) adds the newly created div to the end of the body of the webpage.-->

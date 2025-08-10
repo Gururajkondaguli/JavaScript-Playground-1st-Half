@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Event Example</title>
+  <style>
+    #output {
+      font-size: 18px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<label for="textInput">Type something:</label>
+<input type="text" id="textInput" placeholder="Start typing...">
+
+<p id="output"></p>
+
+<script>
+  // Select the input element and the output paragraph
+  const inputField = document.getElementById('textInput');
+  const outputParagraph = document.getElementById('output');
+
+  // Add event listener for the 'input' event
+  inputField.addEventListener('input', function() {
+    // Display the current value of the input field
+    outputParagraph.textContent = 'You typed: ' + inputField.value;
+  });
+</script>
+
+</body>
+</html>

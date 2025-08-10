@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Example</title>
+</head>
+<body>
+<h1>Welcome to my Website!</h1>
+
+--------------------------------------------------------------------------------------------------
+
+<p id="example">This is some text that will change.</p>
+
+--------------------------------------------------------------------------------------------------
+<button onclick="changeText()">Click to Change Text</button>
+--------------------------------------------------------------------------------------------------
+<script>
+  function changeText() {
+    document.getElementById("example").textContent = "New text!";
+  }
+</script>
+
+--------------------------------------------------------------------------------------------------
+</body>
+</html>
+
+
+
+
+
+
+<!--Explanation:-->
+
+<!--The HTML contains a heading (<h1>), a paragraph (<p id="example">), and a button (<button>).-->
+<!--  The JavaScript function changeText() updates the text of the paragraph with the id="example" when the button is clicked.-->
+<!--  -->

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Remove Div Example</title>
+</head>
+<body>
+<h1>Click the Button to Remove the Div</h1>
+<button onclick="removeDiv()">Remove Div</button>
+
+<script>
+  // Create a new div element
+  let newDiv = document.createElement("div");
+  newDiv.textContent = "This div will be removed.";
+  newDiv.style.backgroundColor = "lightcoral";
+  newDiv.style.padding = "20px";
+  newDiv.style.marginTop = "10px";
+
+  // Add the new div to the body when the page loads
+  document.body.appendChild(newDiv);
+
+  function removeDiv() {
+    // Remove the div from the body
+    document.body.removeChild(newDiv);
+  }
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Focus Example</title>
+  <style>
+    .focused {
+      border: 2px solid green;
+    }
+  </style>
+</head>
+<body>
+
+<label for="emailInput">Enter your email:</label>
+<input type="email" id="emailInput" placeholder="Email">
+
+<p id="status"></p>
+
+<script>
+  // Select the input element and the status paragraph
+  const inputField = document.getElementById('emailInput');
+  const statusParagraph = document.getElementById('status');
+
+  // Add event listener for the 'focus' event
+  inputField.addEventListener('focus', function() {
+    // Change the border color and show a message
+    inputField.classList.add('focused');
+    statusParagraph.textContent = 'Input field is focused!';
+  });
+
+  // Optional: Add event listener for 'blur' event to revert back
+  inputField.addEventListener('blur', function() {
+    // Remove the border color and clear the message
+    inputField.classList.remove('focused');
+    statusParagraph.textContent = '';
+  });
+</script>
+
+</body>
+</html>

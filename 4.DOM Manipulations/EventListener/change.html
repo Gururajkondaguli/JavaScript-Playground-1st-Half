@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Input Change Example</title>
+</head>
+<body>
+
+<label for="nameInput">Enter your name:</label>
+<input type="text" id="nameInput" placeholder="Type your name">
+
+<p id="output"></p>
+
+<script>
+  // Select the input element
+  const inputField = document.getElementById('nameInput');
+  const outputParagraph = document.getElementById('output');
+
+  // Add event listener for the 'change' event
+  inputField.addEventListener('change', function() {
+    // Display the value of the input in the paragraph
+    outputParagraph.textContent = 'You entered: ' + inputField.value;
+  });
+</script>
+
+</body>
+</html>
